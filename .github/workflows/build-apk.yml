@@ -1,9 +1,6 @@
 name: Build APK (Java overlay on original bytecode)
 
 on:
-  push:
-    branches: [main]
-  pull_request:
   workflow_dispatch:
 
 jobs:
